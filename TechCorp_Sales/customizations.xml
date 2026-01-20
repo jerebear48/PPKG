@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WindowsCustomizations>
+  <PackageConfig xmlns="urn:schemas-Microsoft-com:Windows-ICD-Package-Config.v1.0">
+    <ID>{9f51f348-cd3c-4b16-a63e-cac1f5eed1d0}</ID>
+    <Name>TechCorp_Sales</Name>
+    <Version>1.1</Version>
+    <OwnerType>ITAdmin</OwnerType>
+    <Rank>0</Rank>
+    <Notes></Notes>
+  </PackageConfig>
+  <Settings xmlns="urn:schemas-microsoft-com:windows-provisioning">
+    <Customizations>
+      <Common>
+        <ConnectivityProfiles>
+          <WLAN>
+            <Profiles>
+              <Profile Name="Wi-Fi-BELL962">C:\WiFi\Wi-Fi-BELL962.xml</Profile>
+            </Profiles>
+          </WLAN>
+        </ConnectivityProfiles>
+        <OOBE>
+          <Desktop>
+            <HideOobe>True</HideOobe>
+          </Desktop>
+        </OOBE>
+        <Personalization>
+          <DeployDesktopImage>C:\Users\jerem\Downloads\Sales.jpg</DeployDesktopImage>
+        </Personalization>
+      </Common>
+    </Customizations>
+  </Settings>
+</WindowsCustomizations>

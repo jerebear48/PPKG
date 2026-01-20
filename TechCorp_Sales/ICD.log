@@ -1,0 +1,77 @@
+1/20/2026 3:02:53 PM Info Project 'TechCorp_Sales' created successfully and added to workspace
+1/20/2026 3:02:54 PM Info Loading scenario ID: d2fa89db-1251-4bdf-b1bf-4b96016aaea4, URI: http://localhost:9098/Scenarios/d2fa89db-1251-4bdf-b1bf-4b96016aaea4/Index.html
+1/20/2026 5:06:55 PM Error Exception occurred. Error: System.InvalidOperationException: A null value was returned where an instance of HttpResponseMessage was expected.
+   at System.Web.Http.Controllers.ResponseMessageResultConverter.Convert(HttpControllerContext controllerContext, Object actionResult)
+   at System.Web.Http.Controllers.ApiControllerActionInvoker.<InvokeActionAsyncCore>d__1.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Web.Http.Controllers.ActionFilterResult.<ExecuteAsync>d__5.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Web.Http.Controllers.ExceptionFilterResult.<ExecuteAsync>d__6.MoveNext()
+1/20/2026 5:07:45 PM Info Clear all Config Template answers
+1/20/2026 5:07:45 PM Info Save Config Template answers for active project
+1/20/2026 5:07:45 PM Info !ConfigureTemplate, Value: true
+1/20/2026 5:07:45 PM Info !EnableSharedPC, Value: false
+1/20/2026 5:07:45 PM Info !enableDeviceSharing_display, Value: Yes
+1/20/2026 5:07:45 PM Info !disableDeviceSharing, Value: No
+1/20/2026 5:07:45 PM Info SharedPC//EnableSharedPCMode, Value: true
+1/20/2026 5:07:45 PM Info SharedPC//AccountManagement//DeletionPolicy, Value: 2
+1/20/2026 5:07:45 PM Info SharedPC//AccountManagement//AccountModel, Value: 2
+1/20/2026 5:07:45 PM Info SharedPC//AccountManagement//DiskLevelCaching, Value: 50
+1/20/2026 5:07:45 PM Info SharedPC/AccountManagement/DiskLevelCaching, Value: 25
+1/20/2026 5:07:45 PM Info SharedPC//AccountManagement//EnableAccountManager, Value: true
+1/20/2026 5:07:45 PM Info SharedPC//ConfigureApplications, Value: true
+1/20/2026 5:07:45 PM Info SharedPC//PolicyCustomization//SetEduPolicies, Value: true
+1/20/2026 5:07:45 PM Info SharedPC//PolicyCustomization//SetPowerPolicies, Value: true
+1/20/2026 5:07:45 PM Info SharedPC//PolicyCustomization//SignInOnResume, Value: true
+1/20/2026 5:07:45 PM Info Policies//ApplicationManagement//AllowAllTrustedApps, Value: 0
+1/20/2026 5:07:45 PM Info Policies//ApplicationManagement//AllowDeveloperUnlock, Value: 0
+1/20/2026 5:07:45 PM Info Policies//Experience//AllowManualMDMUnenrollment, Value: 0
+1/20/2026 5:07:45 PM Info Policies//Security//AllowAddProvisioningPackage, Value: 0
+1/20/2026 5:07:45 PM Info Policies//Security//AllowRemoveProvisioningPackage, Value: 0
+1/20/2026 5:07:45 PM Info Policies//Update//AllowAutoUpdate, Value: 4
+1/20/2026 5:07:45 PM Info !EnableCleanPC, Value: false
+1/20/2026 5:07:45 PM Info CleanPC//CleanPCWithoutRetainingUserData, Value: 1
+1/20/2026 5:07:45 PM Info !EnableCleanPcDisplayFalse, Value: No
+1/20/2026 5:07:45 PM Info OOBE/Desktop/HideOOBE, Value: true
+1/20/2026 5:07:45 PM Info !ConfigureTemplate, Value: true
+1/20/2026 5:07:45 PM Info !ConfigureWiFi, Value: true
+1/20/2026 5:07:45 PM Info !configureWiFi_transparent, Value: Wired
+1/20/2026 5:07:45 PM Info !SecurityType, Value: Open
+1/20/2026 5:07:45 PM Info Project 'TechCorp_Sales' created successfully and added to workspace
+1/20/2026 5:08:20 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploycompanylogo
+1/20/2026 5:08:21 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:08:31 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization
+1/20/2026 5:09:45 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:10:32 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:10:49 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:10:49 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:11:18 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:11:19 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:11:20 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:11:42 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization
+1/20/2026 5:12:06 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization
+1/20/2026 5:18:34 PM Info Project 'TechCorp_Sales' created successfully and added to workspace
+1/20/2026 5:18:46 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:18:59 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-devdetail
+1/20/2026 5:20:41 PM Info Navigating to URI https://docs.microsoft.com/windows/configuration/wcd/wcd-personalization#deploydesktopimage
+1/20/2026 5:21:36 PM Info Start Provisioning package Build for Project: TechCorp_Sales
+1/20/2026 5:21:53 PM Info Exporting customizations as a Provisioning Package to 'C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-126_80532.18_839662528.1'
+1/20/2026 5:21:53 PM Info Adding runtime settings to Provisioning Package
+1/20/2026 5:21:53 PM Info CreateTempDirectory: Create directory: C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-151_80532.18_633332513.2
+1/20/2026 5:21:53 PM Info provxml writer, path = C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-151_80532.18_633332513.2\Prov\RunTime\0__ConnectivityProfiles_WLAN_Profiles_0.provxml
+1/20/2026 5:21:53 PM Info provxml writer, path = C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-151_80532.18_633332513.2\Prov\RunTime\1__OOBE_Desktop_HideOobe.provxml
+1/20/2026 5:21:53 PM Info provxml writer, path = C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-151_80532.18_633332513.2\Prov\RunTime\2__Personalization_DeployDesktopImage.provxml
+1/20/2026 5:21:53 PM Info Adding deployment settings to Provisioning Package
+1/20/2026 5:21:53 PM Info Adding file assets to Provisioning Package
+1/20/2026 5:21:53 PM Info Packaging file asset C:\Users\jerem\Downloads\Sales.jpg
+1/20/2026 5:21:53 PM Info CopyFile: Source path: C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-286_80532.18_1383312345.cat, Target path: C:\Users\jerem\Documents\Windows Imaging and Configuration Designer (WICD)\TechCorp_Sales\TechCorp_Sales.cat
+1/20/2026 5:21:53 PM Info CopyFile: Source path: C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-126_80532.18_839662528.1, Target path: C:\Users\jerem\Documents\Windows Imaging and Configuration Designer (WICD)\TechCorp_Sales\TechCorp_Sales.ppkg
+1/20/2026 5:21:53 PM Info DeleteFile: File '' does not exist
+1/20/2026 5:21:53 PM Info DeleteFile: File 'C:\Users\jerem\AppData\Local\Temp\ICD_20260120-172153-126_80532.18_839662528.1' does not exist
+1/20/2026 5:21:53 PM Info Media Creation Build Success page
+1/20/2026 5:21:54 PM Info Build workflow finished.
+1/20/2026 5:25:22 PM Info Start Provisioning package Build for Project: TechCorp_Sales
